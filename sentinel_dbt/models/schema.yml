@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: stg_tft_participants
+    description: "ตารางข้อมูลผู้เล่นที่ดึงมาจาก JSON ของ TFT"
+    columns:
+      - name: puuid
+        description: "รหัสผู้เล่น"
+        tests:
+          - not_null
+
+      - name: gold_left
+        description: "ทองที่เหลือตอนจบเกม"
+        tests:
+          - not_null
+
+      - name: total_damage_to_players
+        description: "ดาเมจรวมที่ทำใส่ผู้เล่นอื่น"
+        tests:
+          - not_null
+
+      - name: level
+        description: "เลเวลของผู้เล่น"
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]

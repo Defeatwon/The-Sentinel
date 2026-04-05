@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: tft_raw
+    description: "ข้อมูลดิบจากเกม TFT ที่แปลงเป็น Parquet แล้ว"
+    tables:
+      - name: participants
+        meta:
+          external_location: "../processed_data/participants_partitioned/**/*.parquet"
+      - name: units
+        meta:
+          external_location: "../processed_data/units.parquet"

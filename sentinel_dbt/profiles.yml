@@ -1,0 +1,8 @@
+sentinel_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: sentinel_db.duckdb 
+      extensions:
+        - parquet
